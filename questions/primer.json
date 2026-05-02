@@ -1,0 +1,148 @@
+{
+  "subject": "Primer Predmeta",
+  "description": "Ovaj fajl je šablon. Kopiraj ga, preimenuj u naziv svog predmeta (npr. hrm.json) i unesi svoja pitanja.",
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Tema A",
+      "question": "Ovo je primer pitanja sa JEDNIM tačnim odgovorom (radio dugme). Koji od navedenih odgovora je tačan?",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Netačan odgovor A", "image": null },
+        { "id": "b", "text": "Tačan odgovor B", "image": null },
+        { "id": "c", "text": "Netačan odgovor C", "image": null },
+        { "id": "d", "text": "Netačan odgovor D", "image": null }
+      ],
+      "correct": ["b"],
+      "explanation": "Objašnjenje zašto je B tačan odgovor. Ovo polje je opciono — možeš ga izostaviti."
+    },
+    {
+      "id": 2,
+      "topic": "Tema A",
+      "question": "Ovo je primer pitanja sa VIŠE tačnih odgovora (checkbox). Koji od navedenih odgovora su tačni?",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Tačan odgovor A", "image": null },
+        { "id": "b", "text": "Netačan odgovor B", "image": null },
+        { "id": "c", "text": "Tačan odgovor C", "image": null },
+        { "id": "d", "text": "Netačan odgovor D", "image": null },
+        { "id": "e", "text": "Tačan odgovor E", "image": null }
+      ],
+      "correct": ["a", "c", "e"],
+      "explanation": "Odgovori A, C i E su tačni. Kada ima više tačnih, aplikacija automatski prikazuje checkbox umesto radio dugmadi."
+    },
+    {
+      "id": 3,
+      "topic": "Tema A",
+      "question": "Primer pitanja sa slikom u pitanju. Polje questionImage može biti:\n- null (nema slike)\n- '/images/moja-slika.png' (slika iz foldera public/images/)\n- 'https://example.com/slika.jpg' (eksterni URL)",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Odgovor A", "image": null },
+        { "id": "b", "text": "Odgovor B", "image": null },
+        { "id": "c", "text": "Tačan odgovor C", "image": null },
+        { "id": "d", "text": "Odgovor D", "image": null }
+      ],
+      "correct": ["c"],
+      "explanation": null
+    },
+    {
+      "id": 4,
+      "topic": "Tema B",
+      "question": "Primer pitanja gde odgovori imaju slike. Polje image u svakom odgovoru funkcioniše isto kao questionImage.",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Odgovor A", "image": null },
+        { "id": "b", "text": "Tačan odgovor B", "image": null },
+        { "id": "c", "text": "Odgovor C", "image": null },
+        { "id": "d", "text": "Odgovor D", "image": null }
+      ],
+      "correct": ["b"],
+      "explanation": null
+    },
+    {
+      "id": 5,
+      "topic": "Tema B",
+      "question": "Peto primer pitanje iz Teme B — jednan tačan odgovor.",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Odgovor A", "image": null },
+        { "id": "b", "text": "Odgovor B", "image": null },
+        { "id": "c", "text": "Odgovor C", "image": null },
+        { "id": "d", "text": "Tačan odgovor D", "image": null }
+      ],
+      "correct": ["d"],
+      "explanation": "Kraće objašnjenje."
+    },
+    {
+      "id": 6,
+      "topic": "Tema B",
+      "question": "Šesto pitanje — dva tačna odgovora od četiri ponuđena.",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Tačan odgovor A", "image": null },
+        { "id": "b", "text": "Netačan odgovor B", "image": null },
+        { "id": "c", "text": "Netačan odgovor C", "image": null },
+        { "id": "d", "text": "Tačan odgovor D", "image": null }
+      ],
+      "correct": ["a", "d"],
+      "explanation": null
+    },
+    {
+      "id": 7,
+      "topic": "Tema C",
+      "question": "Sedmo pitanje iz Teme C.",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Odgovor A", "image": null },
+        { "id": "b", "text": "Tačan odgovor B", "image": null },
+        { "id": "c", "text": "Odgovor C", "image": null },
+        { "id": "d", "text": "Odgovor D", "image": null }
+      ],
+      "correct": ["b"],
+      "explanation": null
+    },
+    {
+      "id": 8,
+      "topic": "Tema C",
+      "question": "Osmo pitanje — tri tačna odgovora od pet.",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Netačan odgovor A", "image": null },
+        { "id": "b", "text": "Tačan odgovor B", "image": null },
+        { "id": "c", "text": "Tačan odgovor C", "image": null },
+        { "id": "d", "text": "Netačan odgovor D", "image": null },
+        { "id": "e", "text": "Tačan odgovor E", "image": null }
+      ],
+      "correct": ["b", "c", "e"],
+      "explanation": "Objašnjenje za ovo pitanje."
+    },
+    {
+      "id": 9,
+      "topic": "Tema C",
+      "question": "Deveto pitanje — samo jedan tačan odgovor.",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Tačan odgovor A", "image": null },
+        { "id": "b", "text": "Odgovor B", "image": null },
+        { "id": "c", "text": "Odgovor C", "image": null },
+        { "id": "d", "text": "Odgovor D", "image": null }
+      ],
+      "correct": ["a"],
+      "explanation": null
+    },
+    {
+      "id": 10,
+      "topic": "Tema C",
+      "question": "Deseto pitanje. Možeš imati koliko god hoćeš pitanja u jednom fajlu.",
+      "questionImage": null,
+      "answers": [
+        { "id": "a", "text": "Odgovor A", "image": null },
+        { "id": "b", "text": "Odgovor B", "image": null },
+        { "id": "c", "text": "Tačan odgovor C", "image": null },
+        { "id": "d", "text": "Odgovor D", "image": null }
+      ],
+      "correct": ["c"],
+      "explanation": "Zapamti: polje 'correct' je uvek niz (array). Za jedan odgovor: [\"c\"], za više: [\"a\", \"c\"]."
+    }
+  ]
+}

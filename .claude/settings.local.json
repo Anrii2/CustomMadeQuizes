@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node server.js)",
+      "Bash(curl -s http://localhost:3000/api/question-files)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp"
+    ]
+  }
+}
